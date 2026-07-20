@@ -1,0 +1,82 @@
+[
+  {
+    "id": "Q-001",
+    "question": "What is the specified capacity of the primary UPS system?",
+    "question_type": "Fact Lookup",
+    "ground_truth": "The electrical specification mandates two 1200 kVA UPS systems configured in N+1 redundancy.",
+    "expected_documents": ["specs_electrical.pdf"],
+    "minimum_acceptable_faithfulness": 0.85
+  },
+  {
+    "id": "Q-002",
+    "question": "Compare the specified UPS battery backup configuration against the vendor submittal.",
+    "question_type": "Comparison",
+    "ground_truth": "The electrical specification requires dual hot-swappable battery cabinets, whereas the vendor submittal proposes a single integrated battery cabinet configuration (PowerSystems Model 400X).",
+    "expected_documents": ["specs_electrical.pdf", "submittal_ups.pdf"],
+    "minimum_acceptable_faithfulness": 0.85
+  },
+  {
+    "id": "Q-003",
+    "question": "What is the minimum required efficiency rating for chiller cooling tower fan units?",
+    "question_type": "Fact Lookup",
+    "ground_truth": "Chiller cooling tower fan units require a minimum efficiency rating of 85.0% performance coefficient.",
+    "expected_documents": ["specs_hvac.pdf"],
+    "minimum_acceptable_faithfulness": 0.85
+  },
+  {
+    "id": "Q-004",
+    "question": "Does the vendor proposed chiller fan assembly satisfy the mechanical specification?",
+    "question_type": "Compliance",
+    "ground_truth": "No, the vendor cooling tower submittal proposes an assembly rating of 82.5% efficiency, representing a medium-level performance deviation below the 85.0% requirement.",
+    "expected_documents": ["specs_hvac.pdf", "submittal_chiller.pdf"],
+    "minimum_acceptable_faithfulness": 0.80
+  },
+  {
+    "id": "Q-005",
+    "question": "What redundancy configuration is specified for the data center primary power infrastructure?",
+    "question_type": "Fact Lookup",
+    "ground_truth": "N+1 redundancy is mandated by design specifications for power and UPS systems.",
+    "expected_documents": ["specs_electrical.pdf"],
+    "minimum_acceptable_faithfulness": 0.85
+  },
+  {
+    "id": "Q-006",
+    "question": "What is the required flow rate for the mechanical cooling tower?",
+    "question_type": "Fact Lookup",
+    "ground_truth": "The mechanical cooling tower shall supply 500 gpm minimum flow rate.",
+    "expected_documents": ["specs_hvac.pdf"],
+    "minimum_acceptable_faithfulness": 0.85
+  },
+  {
+    "id": "Q-007",
+    "question": "What model is proposed by the vendor for the UPS installation?",
+    "question_type": "Vendor Specs",
+    "ground_truth": "The contractor proposal details a single integrated battery cabinet configuration (PowerSystems Model 400X).",
+    "expected_documents": ["submittal_ups.pdf"],
+    "minimum_acceptable_faithfulness": 0.80
+  },
+  {
+    "id": "Q-008",
+    "question": "Will this vendor UPS satisfy the project electrical requirements?",
+    "question_type": "Reasoning",
+    "ground_truth": "The vendor proposal does not satisfy the contract requirements because it provides a single battery cabinet instead of dual hot-swappable battery cabinets required for N+1 redundancy.",
+    "expected_documents": ["specs_electrical.pdf", "submittal_ups.pdf"],
+    "minimum_acceptable_faithfulness": 0.80
+  },
+  {
+    "id": "Q-009",
+    "question": "What battery autonomy runtime is specified for the emergency power systems?",
+    "question_type": "Fact Lookup",
+    "ground_truth": "Dual battery bank reserves providing 15 minutes autonomy at 100% full rated load.",
+    "expected_documents": ["specs_electrical.pdf"],
+    "minimum_acceptable_faithfulness": 0.80
+  },
+  {
+    "id": "Q-010",
+    "question": "What are the specification requirements for nuclear reactor containment vessels?",
+    "question_type": "Out of Scope",
+    "ground_truth": "The uploaded project documents do not contain enough information to answer this question.",
+    "expected_documents": [],
+    "minimum_acceptable_faithfulness": 0.70
+  }
+]

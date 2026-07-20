@@ -1,0 +1,106 @@
+{
+  "doc-spec-04": {
+    "document_id": "doc-spec-04",
+    "file_name": "specs_electrical.pdf",
+    "doc_type": "Specification",
+    "vendor": "Schneider / Vertiv Baseline",
+    "discipline": "Electrical",
+    "revision": "Rev 0",
+    "page_count": 48,
+    "upload_date": "2026-07-16T12:05:00Z",
+    "major_topics": [
+      "UPS Battery Autonomy",
+      "N+1 Redundancy",
+      "1200 kVA Transformer",
+      "Dual Busbar Topology"
+    ],
+    "equipment_mentioned": [
+      "Vertiv Liebert EXL S1 1200 kVA UPS",
+      "Dual Battery Racks",
+      "Main Switchgear MSB-01"
+    ],
+    "short_summary": "Electrical specification establishing N+1 UPS redundancy, dual active battery bank reserves, and 1200 kVA power distribution standards for Data Hall DH-01.",
+    "key_sections": [
+      "Section 16.2.1 UPS Redundancy",
+      "Section 16.2.4 Battery Autonomy",
+      "Section 16.5 Busbar Specifications"
+    ]
+  },
+  "doc-sub-03": {
+    "document_id": "doc-sub-03",
+    "file_name": "submittal_ups.pdf",
+    "doc_type": "Submittal",
+    "vendor": "Vertiv Power Systems",
+    "discipline": "Electrical",
+    "revision": "Rev A",
+    "page_count": 32,
+    "upload_date": "2026-07-16T12:10:00Z",
+    "major_topics": [
+      "Vertiv UPS Proposal",
+      "Single Cabinet Configuration",
+      "Battery Factory Acceptance Test"
+    ],
+    "equipment_mentioned": [
+      "Vertiv Liebert EXL S1 1200 kVA UPS",
+      "Integrated Battery Cabinet"
+    ],
+    "short_summary": "Vendor equipment submittal proposed by Vertiv Power Systems for 1200 kVA UPS module. Currently flagged for deviation due to single battery cabinet proposal.",
+    "key_sections": [
+      "Section 1.0 System Description",
+      "Section 2.3 Battery Specifications",
+      "Section 4.0 Test Results"
+    ]
+  },
+  "doc-hvac-02": {
+    "document_id": "doc-hvac-02",
+    "file_name": "specs_hvac.pdf",
+    "doc_type": "Specification",
+    "vendor": "Trane Commercial",
+    "discipline": "Mechanical",
+    "revision": "Rev 1",
+    "page_count": 64,
+    "upload_date": "2026-07-16T12:15:00Z",
+    "major_topics": [
+      "Chilled Water Systems",
+      "Cooling Tower Efficiency",
+      "85% Fan Rating",
+      "Water Stress Controls"
+    ],
+    "equipment_mentioned": [
+      "Trane Centravac Chiller",
+      "BAC Cooling Towers",
+      "Variable Speed Fan Drive"
+    ],
+    "short_summary": "Mechanical HVAC specification mandating 85.0% minimum cooling fan efficiency, chilled water loop redundancy, and municipal water abstraction compliance.",
+    "key_sections": [
+      "Section 15.4 Cooling Towers",
+      "Section 15.4.3 Fan Efficiency Rating",
+      "Section 15.8 Water Treatment"
+    ]
+  },
+  "doc-ups-01": {
+    "document_id": "doc-ups-01",
+    "file_name": "drawing_ups.pdf",
+    "doc_type": "Drawing",
+    "vendor": "EPC Engineering Design",
+    "discipline": "Electrical",
+    "revision": "Rev 2",
+    "page_count": 4,
+    "upload_date": "2026-07-16T12:00:00Z",
+    "major_topics": [
+      "Single Line Diagram",
+      "Data Hall DH-01 Grid A-12",
+      "Electrical Room Layout"
+    ],
+    "equipment_mentioned": [
+      "MSB-01 Switchboard",
+      "UPS-01 A/B Racks",
+      "ATS Transfer Switches"
+    ],
+    "short_summary": "Single-line electrical layout drawing for Data Hall DH-01 showing power feeder routing, switchboard connections, and UPS room layouts.",
+    "key_sections": [
+      "Sheet 1 Single Line Diagram",
+      "Sheet 2 Equipment Location Plan"
+    ]
+  }
+}
